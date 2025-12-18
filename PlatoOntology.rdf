@@ -1,0 +1,1896 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18/"
+     xml:base="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-18="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#aimsAt -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#aimsAt">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#aimsAt"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DivineCraftsman"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#aimsAt"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TrueCraft"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#aimsAt"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Form"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#craftedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#craftedBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#crafts"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#craftedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#craftedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DivineCraftsman"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#crafts -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#crafts">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#crafts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DivineCraftsman"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#crafts"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasBody -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasBody">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasBody"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanPerson"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasBody"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanBody"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasDominantSoulPart -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasDominantSoulPart">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasDominantSoulPart"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasDominantSoulPart"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SoulPart"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanPerson"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EducationalLevel"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEpistemicState -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEpistemicState">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEpistemicState"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEpistemicState"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EpistemicState"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasFaculty -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasFaculty">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasFaculty"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasFaculty"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CognitiveFaculty"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasSoul -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasSoul">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasSoul"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanPerson"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasSoul"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasSoulPart -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasSoulPart">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasSoulPart"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasSoulPart"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SoulPart"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#imitates -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#imitates">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#imitates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ImitativeArt"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#imitates"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isDirectedAt -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isDirectedAt">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isDirectedAt"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CognitiveFaculty"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isDirectedAt"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Form"/>
+            </owl:Restriction>
+        </rdfs:range>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isDirectedAt"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicalEntity"/>
+            </owl:Restriction>
+        </rdfs:range>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isDirectedAt"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isRuledBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isRuledBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#rules"/>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isRuledBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#City"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isRuledBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SocialRole"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Form"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#playsRole -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#playsRole">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#playsRole"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanPerson"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#playsRole"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SocialRole"/>
+            </owl:Restriction>
+        </rdfs:domain>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#rules -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#rules">
+        <rdfs:domain>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#rules"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SocialRole"/>
+            </owl:Restriction>
+        </rdfs:domain>
+        <rdfs:range>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#rules"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#City"/>
+            </owl:Restriction>
+        </rdfs:range>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Animal -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Animal">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#AppetitiveDominatedSoul -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#AppetitiveDominatedSoul">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasDominantSoulPart"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#AppetitivePart"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#AppetitivePart -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#AppetitivePart">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SoulPart"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#AristocraticCity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#AristocraticCity">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousCity"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isRuledBy"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PhilosopherRuler"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousCity"/>
+        <rdfs:comment>I placed AristocraticCity into VirtousCity to make it easier when creating an individual</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Arithmetic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Arithmetic">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicsDiscipline"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Geometry"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Artifact -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Artifact">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Auxiliary -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Auxiliary">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanPerson"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#GymnasticTraining"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MilitaryPhysicalTraining"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MusicalTraining"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SupervisedPlay"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasSoul"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SpiritedDominatedSoul"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEpistemicState"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#OpinionDoxa"/>
+                                    </owl:Restriction>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasFaculty"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Belief"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SocialRole"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Bed -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Bed">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Artifact"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Belief -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Belief">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CognitiveFaculty"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Circle -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Circle">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#GeometricFigure"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#City -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#City">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CulturalSocialEntiity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CivicExperience -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CivicExperience">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EducationalLevel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CognitiveFaculty -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CognitiveFaculty">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EpistemicEntity"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EpistemicState"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CourageousState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CourageousState">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousState"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfCourage"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousState"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CowardnessState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CowardnessState">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ViciousState"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CulturalSocialEntiity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CulturalSocialEntiity">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#IntelligibleEntity"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PsychologicalEntity"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+        <rdfs:comment>Cultural entities are products of collective human life: political regimes, social roles, institutions, and structured activities. In some cases Plato treats these as reflections of psychic order rather than merely conventional constructs.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DemocraticCity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DemocraticCity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#City"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DialecticDiscipline -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DialecticDiscipline">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TheoreticalDiscipline"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicsDiscipline"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DialecticEducation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DialecticEducation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EducationalLevel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DivineCraftsman -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DivineCraftsman">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#IntelligibleEntity"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#aimsAt"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Form"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#crafts"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Dog -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Dog">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Animal"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Horse"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EducationalLevel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EducationalLevel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CulturalSocialEntiity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EpistemicEntity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EpistemicEntity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PsychologicalEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EpistemicState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EpistemicState">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EpistemicEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EthicalForm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EthicalForm">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Form"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EthicalState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EthicalState">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PsychologicalEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FalseBelief -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FalseBelief">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#OpinionDoxa"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TrueBelief"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Form -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Form">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#IntelligibleEntity"/>
+        <rdfs:comment>Forms are the stable objects of understanding, contrasted with the shifting plurality of sensibles. They are the ontological foundation of sensible reality</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfBeauty -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfBeauty">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#NamedForm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfCourage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfCourage">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#NamedForm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfDifference -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfDifference">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RelationalForm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfDissimilarity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfDissimilarity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RelationalForm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfEquality -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfEquality">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#NamedForm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfGood -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfGood">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#NamedForm"/>
+        <rdfs:comment>The Good is the ultimate object toward which every soul implicitly aims; it grounds the intelligibility of other things.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfJustice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfJustice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#NamedForm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfModeration -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfModeration">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#NamedForm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfProportion -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfProportion">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RelationalForm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfSameness -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfSameness">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RelationalForm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfSimilarity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfSimilarity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RelationalForm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfWisdom -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfWisdom">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#NamedForm"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#GeometricFigure -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#GeometricFigure">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicalEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Geometry -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Geometry">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicsDiscipline"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#GymnasticTraining -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#GymnasticTraining">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EducationalLevel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HappinessState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HappinessState">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PsychologicalEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Horse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Horse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Animal"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#House -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#House">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Artifact"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanActivity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanActivity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CulturalSocialEntiity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanBody -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanBody">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanPerson -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanPerson">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasBody"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanBody"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasSoul"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#IntelligibleEntity"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PsychologicalEntity"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PsychologicalEntity"/>
+        <rdfs:comment>The principle of life. Humans are esentially their soul. The soul is the primary subject of ethical, epistemic, and political analysis in Plato. It is structured, dynamic, and capable of internal harmony or disorder.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Ignorance -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Ignorance">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EpistemicState"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Imagination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Imagination">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CognitiveFaculty"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ImitativeArt -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ImitativeArt">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanActivity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#IntelligibleEntity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#IntelligibleEntity">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PsychologicalEntity"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+        <rdfs:comment>Intelligible entities are those grasped by intellect rather than sense perception. They are stable, non-changing, and serve as the objects of knowledge (epistēmē). This class grounds Plato’s distinction between what is and what merely becomes.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#IntemperateState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#IntemperateState">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ViciousState"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#JustState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#JustState">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousState"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfJustice"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousState"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#KnowledgeEpisteme -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#KnowledgeEpisteme">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EpistemicState"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicalCraft -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicalCraft">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TrueCraft"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicalEntity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicalEntity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#IntelligibleEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicsDiscipline -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicsDiscipline">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TheoreticalDiscipline"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicsEducation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicsEducation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EducationalLevel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MedicineCraft -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MedicineCraft">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TrueCraft"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MilitaryPhysicalTraining -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MilitaryPhysicalTraining">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EducationalLevel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ModerateState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ModerateState">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousState"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfModeration"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousState"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MusicalTraining -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MusicalTraining">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EducationalLevel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#NamedForm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#NamedForm">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Form"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#NavigationCraft -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#NavigationCraft">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TrueCraft"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Number -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Number">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicalEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#OligarchicCity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#OligarchicCity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#City"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#OpinionDoxa -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#OpinionDoxa">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EpistemicState"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PaintingArt -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PaintingArt">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ImitativeArt"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PhilosopherRuler -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PhilosopherRuler">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanPerson"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CivicExperience"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DialecticEducation"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#GymnasticTraining"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicsEducation"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MilitaryPhysicalTraining"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MusicalTraining"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SupervisedPlay"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasSoul"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RationallyDominatedSoul"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEpistemicState"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#KnowledgeEpisteme"/>
+                                    </owl:Restriction>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasFaculty"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Understanding"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SocialRole"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Plant -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Plant">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PoetryArt -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PoetryArt">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ImitativeArt"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Producer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Producer">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanPerson"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MusicalTraining"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEducationalStage"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SupervisedPlay"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasSoul"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#AppetitiveDominatedSoul"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasEpistemicState"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#OpinionDoxa"/>
+                                    </owl:Restriction>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasFaculty"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Belief"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SocialRole"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PsychologicalEntity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PsychologicalEntity">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+        <rdfs:comment>This class represents entities that belong to the inner life of the soul: parts of the soul, epistemic states, faculties, and ethical conditions. Plato treats psychic structure as real, analyzable, and causally explanatory. The modern mind-body problem in platonic terms would be soul-body. This PsychologicalEntity class deals with the soul and its faculties.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Ratio -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Ratio">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicalEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RationalPart -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RationalPart">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SoulPart"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RationallyDominatedSoul -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RationallyDominatedSoul">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasDominantSoulPart"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RationalPart"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RelationalForm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RelationalForm">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Form"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SculptureArt -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SculptureArt">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ImitativeArt"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Form"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>Sensible entities belong to the realm of becoming and appearance. They are accessible through perception and are ontologically dependent on intelligible structures. This class captures the ontological inferiority yet practical centrality of the sensible world.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Ship -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Ship">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Artifact"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SocialRole -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SocialRole">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CulturalSocialEntiity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SoulPart -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SoulPart">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PsychologicalEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SpiritedDominatedSoul -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SpiritedDominatedSoul">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#hasDominantSoulPart"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SpiritedPart"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SpiritedPart -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SpiritedPart">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SoulPart"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Square -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Square">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#GeometricFigure"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SupervisedPlay -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SupervisedPlay">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EducationalLevel"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TheoreticalDiscipline -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TheoreticalDiscipline">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanActivity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Thought -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Thought">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CognitiveFaculty"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TimocraticCity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TimocraticCity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#City"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TragedyArt -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TragedyArt">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ImitativeArt"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Tree -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Tree">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Plant"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Triangle -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Triangle">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#GeometricFigure"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TrueBelief -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TrueBelief">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#OpinionDoxa"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isDirectedAt"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SensibleEntity"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#OpinionDoxa"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TrueCraft -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TrueCraft">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanActivity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TyrannicalCity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TyrannicalCity">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#City"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Understanding -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Understanding">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CognitiveFaculty"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#UnjustState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#UnjustState">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ViciousState"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ViciousState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ViciousState">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EthicalState"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousState"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousCity -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousCity">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#City"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#isRuledBy"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PhilosopherRuler"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfCourage"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfGood"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfJustice"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfModeration"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfWisdom"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#City"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousState">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#EthicalState"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#WiseState -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#WiseState">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousState"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#participatesIn"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#FormOfWisdom"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousState"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#BeliefFaculty -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#BeliefFaculty">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Belief"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Demiurge -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Demiurge"/>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Glaucon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Glaucon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanPerson"/>
+        <untitled-ontology-18:hasBody rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#glauconBody"/>
+        <untitled-ontology-18:hasEducationalStage rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#gymnasticTrainingStage"/>
+        <untitled-ontology-18:hasEducationalStage rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#militaryTrainingStage"/>
+        <untitled-ontology-18:hasEducationalStage rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#musicalTrainingStage"/>
+        <untitled-ontology-18:hasEducationalStage rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#supervisedPlayStage"/>
+        <untitled-ontology-18:hasSoul rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#glauconSoul"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#KnowledgeState -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#KnowledgeState">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#KnowledgeEpisteme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Socrates -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Socrates">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanPerson"/>
+        <untitled-ontology-18:hasBody rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#socratesBody"/>
+        <untitled-ontology-18:hasEducationalStage rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#civicExperienceStage"/>
+        <untitled-ontology-18:hasEducationalStage rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#dialecticEducationStage"/>
+        <untitled-ontology-18:hasEducationalStage rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#gymnasticTrainingStage"/>
+        <untitled-ontology-18:hasEducationalStage rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#mathEducationStage"/>
+        <untitled-ontology-18:hasEducationalStage rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#militaryTrainingStage"/>
+        <untitled-ontology-18:hasEducationalStage rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#musicalTrainingStage"/>
+        <untitled-ontology-18:hasEducationalStage rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#supervisedPlayStage"/>
+        <untitled-ontology-18:hasSoul rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#socratesSoul"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#UnderstandingFaculty -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#UnderstandingFaculty">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Understanding"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#appetitivePartGlaucon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#appetitivePartGlaucon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#AppetitivePart"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#appetitivePartSocrates -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#appetitivePartSocrates">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#AppetitivePart"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#civicExperienceStage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#civicExperienceStage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CivicExperience"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#demiurge -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#demiurge">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DivineCraftsman"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#dialecticEducationStage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#dialecticEducationStage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DialecticEducation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#glauconBody -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#glauconBody">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanBody"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#glauconSoul -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#glauconSoul">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+        <untitled-ontology-18:hasDominantSoulPart rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#spiritedPartGlaucon"/>
+        <untitled-ontology-18:hasEpistemicState rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#opinionState"/>
+        <untitled-ontology-18:hasFaculty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#BeliefFaculty"/>
+        <untitled-ontology-18:hasSoulPart rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#appetitivePartGlaucon"/>
+        <untitled-ontology-18:hasSoulPart rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#rationalPartGlaucon"/>
+        <untitled-ontology-18:hasSoulPart rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#spiritedPartGlaucon"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#gymnasticTrainingStage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#gymnasticTrainingStage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#GymnasticTraining"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#horse1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#horse1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Horse"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#mathEducationStage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#mathEducationStage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicsEducation"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#militaryTrainingStage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#militaryTrainingStage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MilitaryPhysicalTraining"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#musicalTrainingStage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#musicalTrainingStage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MusicalTraining"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#opinionState -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#opinionState">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#OpinionDoxa"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#paintingHorse1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#paintingHorse1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PaintingArt"/>
+        <untitled-ontology-18:imitates rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#horse1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#rationalPartGlaucon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#rationalPartGlaucon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RationalPart"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#rationalPartSocrates -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#rationalPartSocrates">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RationalPart"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#socratesBody -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#socratesBody">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanBody"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#socratesSoul -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#socratesSoul">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanSoul"/>
+        <untitled-ontology-18:hasDominantSoulPart rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#rationalPartSocrates"/>
+        <untitled-ontology-18:hasEpistemicState rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#KnowledgeState"/>
+        <untitled-ontology-18:hasFaculty rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#UnderstandingFaculty"/>
+        <untitled-ontology-18:hasSoulPart rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#appetitivePartSocrates"/>
+        <untitled-ontology-18:hasSoulPart rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#rationalPartSocrates"/>
+        <untitled-ontology-18:hasSoulPart rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#spiritedPartSocrates"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#spiritedPartGlaucon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#spiritedPartGlaucon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SpiritedPart"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#spiritedPartSocrates -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#spiritedPartSocrates">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SpiritedPart"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#supervisedPlayStage -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#supervisedPlayStage">
+        <rdf:type rdf:resource="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SupervisedPlay"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Animal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Artifact"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#HumanBody"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Plant"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#AppetitiveDominatedSoul"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RationallyDominatedSoul"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SpiritedDominatedSoul"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#AppetitivePart"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#RationalPart"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SpiritedPart"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Auxiliary"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PhilosopherRuler"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Producer"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Bed"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#House"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Ship"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Belief"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Imagination"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Thought"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Understanding"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CivicExperience"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DialecticEducation"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#GymnasticTraining"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicsEducation"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MilitaryPhysicalTraining"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MusicalTraining"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SupervisedPlay"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CourageousState"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#JustState"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ModerateState"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#WiseState"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#CowardnessState"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#IntemperateState"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#UnjustState"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DemocraticCity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#OligarchicCity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TimocraticCity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TyrannicalCity"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#VirtuousCity"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#DivineCraftsman"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Form"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicalEntity"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#Ignorance"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#KnowledgeEpisteme"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#OpinionDoxa"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#ImitativeArt"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TheoreticalDiscipline"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TrueCraft"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MathematicalCraft"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#MedicineCraft"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#NavigationCraft"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PaintingArt"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#PoetryArt"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#SculptureArt"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/josealzugaray/ontologies/2025/11/untitled-ontology-18#TragedyArt"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
